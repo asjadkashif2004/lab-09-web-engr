@@ -1,0 +1,98 @@
+/* ========== GLOBAL STYLES ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background: linear-gradient(135deg, #f2f4f7, #e6e9ef);
+    color: #222;
+    line-height: 1.6;
+    padding: 30px;
+}
+
+/* ========== HEADER ========== */
+h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* ========== NEWS CONTAINER ========== */
+#newsContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ========== NEWS CARD ========== */
+.news-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ========== NEWS TITLE ========== */
+.news-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: #34495e;
+}
+
+.news-card h3 a {
+    text-decoration: none;
+    color: #2e86de;
+    transition: color 0.2s;
+}
+
+.news-card h3 a:hover {
+    color: #1b4f72;
+}
+
+/* ========== DESCRIPTION ========== */
+.news-card p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* ========== IMAGE ========== */
+.news-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-top: 10px;
+    object-fit: cover;
+}
+
+/* ========== SOURCE + FOOTER TEXT ========== */
+.news-card small {
+    display: block;
+    margin-top: 8px;
+    color: #777;
+}
+
+/* ========== FOOTER ========== */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #555;
+    font-size: 0.9rem;
+}
